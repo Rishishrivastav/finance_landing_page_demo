@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — IncredFunds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="IncredFunds">
+        <img src="assets/logo.png" alt="IncredFunds logo" class="site-logo">
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="emi.html">EMI Calculator</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-cta small" href="contact.html">Get Started</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="white-bg">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-sub">Reach out for partnerships, investor introductions, or product questions.</p>
+      </div>
+    </section>
+
+    <section class="contact-dark">
+      <div class="container">
+        <div class="contact-area">
+          <form id="contactFormPage" class="contact-form" novalidate>
+            <div class="grid grid-3" style="grid-template-columns:repeat(3,1fr);gap:12px;">
+              <input type="text" id="namePage" name="name" placeholder="Your Name" required>
+              <input type="text" id="mobile" name="mobile" placeholder="Mobile">
+              <input type="email" id="emailPage" name="email" placeholder="your@email.com" required>
+            </div>
+            <textarea id="messagePage" name="message" rows="6" placeholder="Message" required style="margin-top:12px"></textarea>
+            <div class="consent-row">
+              <label class="consent"><input type="checkbox" checked> I Authorise to send notifications via SMS/ CALL/ EMAIL / WHATSAPP.</label>
+            </div>
+            <div style="text-align:center">
+              <button type="submit" class="btn btn-cta">Send Message</button>
+            </div>
+            <div id="formMsgPage" class="form-msg" aria-live="polite" style="text-align:center;margin-top:10px;color:white"></div>
+          </form>
+
+          <div class="contact-info" style="text-align:center;margin-top:22px;color:rgba(255,255,255,0.95)">
+            <p style="margin:8px 0">Need help? <a href="mailto:help@incredfunds.in" style="color:white;text-decoration:underline">help@incredfunds.in</a></p>
+            <p style="margin:6px 0;max-width:900px;margin-left:auto;margin-right:auto;line-height:1.6">2nd Floor, B-205, Tower-B, Noida One Road / Street: Plot No. 8, Block-B, Sector 62, Noida, Gautambuddha Nagar, Uttar Pradesh, 201301</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> IncredFunds</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

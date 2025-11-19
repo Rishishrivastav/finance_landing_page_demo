@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EMI Calculator — IncredFunds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="IncredFunds">
+        <img src="assets/logo.png" alt="IncredFunds logo" class="site-logo">
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="emi.html">EMI Calculator</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-cta small" href="contact.html">Get Started</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="white-bg">
+      <div class="container">
+        <h2 class="section-title" style="text-align:center">EMI Calculator</h2>
+        <p class="section-sub" style="text-align:center">Quickly estimate your monthly installments.</p>
+
+        <div class="grid grid-2 emi-grid" style="align-items:start;gap:28px;margin-top:18px">
+          <div>
+            <div class="card">
+              <form id="emiForm" class="emi-form" onsubmit="return false;">
+                <div class="form-row">
+                  <label for="loanAmount">Loan Amount (₹)</label>
+                  <input type="number" id="loanAmount" value="100000" min="0" />
+                </div>
+                <div class="form-row">
+                  <label for="interestRate">Annual Interest Rate (%)</label>
+                  <input type="number" id="interestRate" value="10" step="0.1" min="0" />
+                </div>
+                <div class="form-row">
+                  <label for="tenureYears">Loan Tenure (Years)</label>
+                  <input type="number" id="tenureYears" value="2" min="0" />
+                </div>
+                <div style="margin-top:16px">
+                  <button id="calcBtn" class="btn btn-cta">Calculate</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div>
+            <div class="result-card card">
+              <h3 style="margin:0 0 8px">Result</h3>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <div>
+                  <div class="section-sub">Monthly EMI</div>
+                  <div id="emiResult" style="font-size:1.8rem;font-weight:800;margin-top:6px">₹0</div>
+                </div>
+                <div class="row small">
+                  <div class="section-sub">Total payment:</div>
+                  <div id="totalPay">₹0</div>
+                </div>
+                <div class="row small">
+                  <div class="section-sub">Total interest:</div>
+                  <div id="totalInterest">₹0</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> IncredFunds</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
